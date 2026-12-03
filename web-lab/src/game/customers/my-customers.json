@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "趕會議的阿哲",
+    "intro": "一點開會，吃飯要快",
+    "budget": 120,
+    "wants": ["招牌鍋貼", "酸辣湯"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "太快了，趕得上開會！",
+      "hated_on_menu": "這味道我不行，先走了",
+      "not_on_menu": "沒賣喔？時間不夠了",
+      "sold_out": "賣完了？我趕時間耶",
+      "too_expensive": "超出午餐預算了"
+    }
+  },
+  {
+    "name": "愛外帶的小雯",
+    "intro": "外帶回座位邊吃邊忙",
+    "budget": 150,
+    "wants": ["玉米鍋貼", "豆漿"],
+    "hates": "韭菜鍋貼",
+    "days": [1, 2, 3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "打包好就走，讚！",
+      "hated_on_menu": "韭菜味太重，下次吧",
+      "not_on_menu": "今天沒有我想吃的",
+      "sold_out": "賣完啦，好可惜",
+      "too_expensive": "這價格有點下不了手"
+    }
+  },
+  {
+    "name": "業務員老周",
+    "intro": "跑完客戶只想快點吃飽",
+    "budget": 100,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": "酸辣湯",
+    "days": [1, 2, 3, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "吃飽了，下午再拚！",
+      "hated_on_menu": "聞到酸辣湯就沒胃口",
+      "not_on_menu": "沒有啊，那我換一家",
+      "sold_out": "又賣完，白跑一趟",
+      "too_expensive": "太貴了，業績還沒到"
+    }
+  }
+]
